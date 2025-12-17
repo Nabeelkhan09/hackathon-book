@@ -1,0 +1,28 @@
+{
+  "id": "module-3-advanced-control/chap-11-safety-in-robotics",
+  "title": "Chapter 11 - Safety in Humanoid Robotics",
+  "description": "Learning Objectives",
+  "source": "@site/docs/module-3-advanced-control/chap-11-safety-in-robotics.md",
+  "sourceDirName": "module-3-advanced-control",
+  "slug": "/module-3-advanced-control/chap-11-safety-in-robotics",
+  "permalink": "/docs/module-3-advanced-control/chap-11-safety-in-robotics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/physical-ai-book/edit/main/docs/module-3-advanced-control/chap-11-safety-in-robotics.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "chap-11-safety-in-robotics",
+    "title": "Chapter 11 - Safety in Humanoid Robotics",
+    "sidebar_label": "11. Safety in Humanoid Robotics"
+  },
+  "sidebar": "bookSidebar",
+  "previous": {
+    "title": "10. Humanoid Robot Simulation",
+    "permalink": "/docs/module-3-advanced-control/chap-10-simulation-environments"
+  },
+  "next": {
+    "title": "12. Ethics and Social Implications of Humanoid Robots",
+    "permalink": "/docs/module-3-advanced-control/chap-12-ethics-humanoid-robotics"
+  }
+}

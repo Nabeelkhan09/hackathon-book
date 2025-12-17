@@ -1,0 +1,169 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/docs",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "intro",
+              "path": "/docs/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-1-foundations/chap-01-introduction-to-physical-ai",
+              "path": "/docs/module-1-foundations/chap-01-introduction-to-physical-ai",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "module-1-foundations/chap-02-history-evolution-humanoid-robotics",
+              "path": "/docs/module-1-foundations/chap-02-history-evolution-humanoid-robotics",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "module-1-foundations/chap-03-physics-for-robotics",
+              "path": "/docs/module-1-foundations/chap-03-physics-for-robotics",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "module-1-foundations/chap-04-mathematics-robot-control",
+              "path": "/docs/module-1-foundations/chap-04-mathematics-robot-control",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "module-2-humanoid-design/chap-05-sensory-systems-in-robots",
+              "path": "/docs/module-2-humanoid-design/chap-05-sensory-systems-in-robots",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "module-2-humanoid-design/chap-06-actuators-and-movement",
+              "path": "/docs/module-2-humanoid-design/chap-06-actuators-and-movement",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "module-2-humanoid-design/chap-07-control-theory-basics",
+              "path": "/docs/module-2-humanoid-design/chap-07-control-theory-basics",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "module-2-humanoid-design/chap-08-robot-operating-systems",
+              "path": "/docs/module-2-humanoid-design/chap-08-robot-operating-systems",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "module-3-advanced-control/chap-09-programming-for-robotics",
+              "path": "/docs/module-3-advanced-control/chap-09-programming-for-robotics",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "module-3-advanced-control/chap-10-simulation-environments",
+              "path": "/docs/module-3-advanced-control/chap-10-simulation-environments",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "module-3-advanced-control/chap-11-safety-in-robotics",
+              "path": "/docs/module-3-advanced-control/chap-11-safety-in-robotics",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "module-3-advanced-control/chap-12-ethics-humanoid-robotics",
+              "path": "/docs/module-3-advanced-control/chap-12-ethics-humanoid-robotics",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "module-4-applications/chap-13-human-robot-interaction-principles",
+              "path": "/docs/module-4-applications/chap-13-human-robot-interaction-principles",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "module-4-applications/chap-14-data-processing-in-robotics",
+              "path": "/docs/module-4-applications/chap-14-data-processing-in-robotics",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "module-4-applications/chap-15-introduction-learning-physical-systems",
+              "path": "/docs/module-4-applications/chap-15-introduction-learning-physical-systems",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "module-4-applications/chap-16-module-project-and-conclusion",
+              "path": "/docs/module-4-applications/chap-16-module-project-and-conclusion",
+              "sidebar": "bookSidebar"
+            },
+            {
+              "id": "tutorial-basics/congratulations",
+              "path": "/docs/tutorial-basics/congratulations",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tutorial-basics/create-a-blog-post",
+              "path": "/docs/tutorial-basics/create-a-blog-post",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tutorial-basics/create-a-document",
+              "path": "/docs/tutorial-basics/create-a-document",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tutorial-basics/create-a-page",
+              "path": "/docs/tutorial-basics/create-a-page",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tutorial-basics/deploy-your-site",
+              "path": "/docs/tutorial-basics/deploy-your-site",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tutorial-basics/markdown-features",
+              "path": "/docs/tutorial-basics/markdown-features",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tutorial-extras/manage-docs-versions",
+              "path": "/docs/tutorial-extras/manage-docs-versions",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tutorial-extras/translate-your-site",
+              "path": "/docs/tutorial-extras/translate-your-site",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/tutorial---basics",
+              "path": "/docs/category/tutorial---basics",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/tutorial---extras",
+              "path": "/docs/category/tutorial---extras",
+              "sidebar": "tutorialSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/docs/intro",
+                "label": "intro"
+              }
+            },
+            "bookSidebar": {
+              "link": {
+                "path": "/docs/module-1-foundations/chap-01-introduction-to-physical-ai",
+                "label": "module-1-foundations/chap-01-introduction-to-physical-ai"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

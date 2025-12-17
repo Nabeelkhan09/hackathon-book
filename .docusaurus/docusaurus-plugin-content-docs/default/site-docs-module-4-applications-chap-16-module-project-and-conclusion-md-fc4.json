@@ -1,0 +1,24 @@
+{
+  "id": "module-4-applications/chap-16-module-project-and-conclusion",
+  "title": "Chapter 16 - Capstone Project and Future Directions",
+  "description": "Learning Objectives",
+  "source": "@site/docs/module-4-applications/chap-16-module-project-and-conclusion.md",
+  "sourceDirName": "module-4-applications",
+  "slug": "/module-4-applications/chap-16-module-project-and-conclusion",
+  "permalink": "/docs/module-4-applications/chap-16-module-project-and-conclusion",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/physical-ai-book/edit/main/docs/module-4-applications/chap-16-module-project-and-conclusion.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "chap-16-module-project-and-conclusion",
+    "title": "Chapter 16 - Capstone Project and Future Directions",
+    "sidebar_label": "16. Capstone Project and Future Directions"
+  },
+  "sidebar": "bookSidebar",
+  "previous": {
+    "title": "15. Learning and Adaptation in Applications",
+    "permalink": "/docs/module-4-applications/chap-15-introduction-learning-physical-systems"
+  }
+}

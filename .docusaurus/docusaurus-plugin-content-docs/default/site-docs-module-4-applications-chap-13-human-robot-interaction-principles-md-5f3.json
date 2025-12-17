@@ -1,0 +1,28 @@
+{
+  "id": "module-4-applications/chap-13-human-robot-interaction-principles",
+  "title": "Chapter 13 - Advanced Human-Robot Interaction in Applications",
+  "description": "Learning Objectives",
+  "source": "@site/docs/module-4-applications/chap-13-human-robot-interaction-principles.md",
+  "sourceDirName": "module-4-applications",
+  "slug": "/module-4-applications/chap-13-human-robot-interaction-principles",
+  "permalink": "/docs/module-4-applications/chap-13-human-robot-interaction-principles",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/physical-ai-book/edit/main/docs/module-4-applications/chap-13-human-robot-interaction-principles.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "chap-13-human-robot-interaction-principles",
+    "title": "Chapter 13 - Advanced Human-Robot Interaction in Applications",
+    "sidebar_label": "13. Advanced HRI in Applications"
+  },
+  "sidebar": "bookSidebar",
+  "previous": {
+    "title": "12. Ethics and Social Implications of Humanoid Robots",
+    "permalink": "/docs/module-3-advanced-control/chap-12-ethics-humanoid-robotics"
+  },
+  "next": {
+    "title": "14. Perception and Cognition for Applications",
+    "permalink": "/docs/module-4-applications/chap-14-data-processing-in-robotics"
+  }
+}

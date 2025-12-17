@@ -1,0 +1,187 @@
+{
+  "/__docusaurus/debug-5ff": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/config-5ba": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/content-a2b": {
+    "__comp": "__comp---theme-debug-contentba-8-ce7",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    },
+    "__props": "__props---docusaurus-debug-content-3-c-0-be2"
+  },
+  "/__docusaurus/debug/globalData-c3c": {
+    "__comp": "__comp---theme-debug-global-dataede-0fa",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/metadata-156": {
+    "__comp": "__comp---theme-debug-site-metadata-68-e-3d4",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/registry-88c": {
+    "__comp": "__comp---theme-debug-registry-679-501",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/routes-000": {
+    "__comp": "__comp---theme-debug-routes-946-699",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/markdown-page-3d7": {
+    "__comp": "__comp---theme-mdx-page-1-f-3-b90",
+    "__context": {
+      "plugin": "plugin---markdown-pagea-74-7b5"
+    },
+    "content": "content---markdown-page-393-028"
+  },
+  "/progress-ce7": {
+    "__comp": "__comp---site-src-pages-progress-js-3-d-9-6e4",
+    "__context": {
+      "plugin": "plugin---markdown-pagea-74-7b5"
+    },
+    "config": "config---progress-5-e-9-a50"
+  },
+  "/docs-a43": {
+    "__comp": "__comp---theme-docs-root-5-e-9-0b6",
+    "__context": {
+      "plugin": "plugin---docsaba-d7c"
+    }
+  },
+  "/docs-6b6": {
+    "__comp": "__comp---theme-doc-version-roota-7-b-5de",
+    "__props": "__props---docs-005-788"
+  },
+  "/docs-322": {
+    "__comp": "__comp---theme-doc-roota-94-67a"
+  },
+  "/docs/category/tutorial---basics-20e": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---docs-category-tutorial-basicsc-8-a-e51"
+  },
+  "/docs/category/tutorial---extras-9ad": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---docs-category-tutorial-extras-6-bb-a82"
+  },
+  "/docs/intro-61d": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-intro-0-e-3-be1"
+  },
+  "/docs/module-1-foundations/chap-01-introduction-to-physical-ai-09f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-module-1-foundations-chap-01-introduction-to-physical-aid-5-c-00e"
+  },
+  "/docs/module-1-foundations/chap-02-history-evolution-humanoid-robotics-ccf": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-module-1-foundations-chap-02-history-evolution-humanoid-robotics-006-999"
+  },
+  "/docs/module-1-foundations/chap-03-physics-for-robotics-e8c": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-module-1-foundations-chap-03-physics-for-robotics-168-c22"
+  },
+  "/docs/module-1-foundations/chap-04-mathematics-robot-control-c7f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-module-1-foundations-chap-04-mathematics-robot-control-24-d-b5a"
+  },
+  "/docs/module-2-humanoid-design/chap-05-sensory-systems-in-robots-7da": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-module-2-humanoid-design-chap-05-sensory-systems-in-robotsd-2-e-ca7"
+  },
+  "/docs/module-2-humanoid-design/chap-06-actuators-and-movement-b89": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-module-2-humanoid-design-chap-06-actuators-and-movementd-83-d17"
+  },
+  "/docs/module-2-humanoid-design/chap-07-control-theory-basics-bfe": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-module-2-humanoid-design-chap-07-control-theory-basics-784-746"
+  },
+  "/docs/module-2-humanoid-design/chap-08-robot-operating-systems-7df": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-module-2-humanoid-design-chap-08-robot-operating-systems-64-b-d79"
+  },
+  "/docs/module-3-advanced-control/chap-09-programming-for-robotics-db6": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-module-3-advanced-control-chap-09-programming-for-roboticsb-57-a9c"
+  },
+  "/docs/module-3-advanced-control/chap-10-simulation-environments-d95": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-module-3-advanced-control-chap-10-simulation-environmentsf-89-790"
+  },
+  "/docs/module-3-advanced-control/chap-11-safety-in-robotics-be2": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-module-3-advanced-control-chap-11-safety-in-robotics-584-369"
+  },
+  "/docs/module-3-advanced-control/chap-12-ethics-humanoid-robotics-8f8": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-module-3-advanced-control-chap-12-ethics-humanoid-robotics-101-182"
+  },
+  "/docs/module-4-applications/chap-13-human-robot-interaction-principles-42e": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-module-4-applications-chap-13-human-robot-interaction-principles-5-f-3-89e"
+  },
+  "/docs/module-4-applications/chap-14-data-processing-in-robotics-ba1": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-module-4-applications-chap-14-data-processing-in-robotics-5-ca-617"
+  },
+  "/docs/module-4-applications/chap-15-introduction-learning-physical-systems-6a6": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-module-4-applications-chap-15-introduction-learning-physical-systemsf-5-b-ff7"
+  },
+  "/docs/module-4-applications/chap-16-module-project-and-conclusion-206": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-module-4-applications-chap-16-module-project-and-conclusionfc-4-bcc"
+  },
+  "/docs/tutorial-basics/congratulations-458": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-tutorial-basics-congratulations-822-958"
+  },
+  "/docs/tutorial-basics/create-a-blog-post-108": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-tutorial-basics-create-a-blog-post-533-e85"
+  },
+  "/docs/tutorial-basics/create-a-document-8fc": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-tutorial-basics-create-a-document-1-e-4-078"
+  },
+  "/docs/tutorial-basics/create-a-page-951": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-tutorial-basics-create-a-page-5-c-8-e19"
+  },
+  "/docs/tutorial-basics/deploy-your-site-4f5": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-tutorial-basics-deploy-your-sitef-55-a3f"
+  },
+  "/docs/tutorial-basics/markdown-features-b05": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-tutorial-basics-markdown-features-18-c-a79"
+  },
+  "/docs/tutorial-extras/manage-docs-versions-978": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-tutorial-extras-manage-docs-versionsdff-6d4"
+  },
+  "/docs/tutorial-extras/translate-your-site-f9a": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-tutorial-extras-translate-your-sitee-44-ddf"
+  },
+  "/-e5f": {
+    "__comp": "__comp---site-src-pages-index-tsx-1-df-d3e",
+    "__context": {
+      "plugin": "plugin---markdown-pagea-74-7b5"
+    },
+    "config": "config---progress-5-e-9-a50"
+  }
+}

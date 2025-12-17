@@ -1,0 +1,28 @@
+{
+  "id": "module-3-advanced-control/chap-12-ethics-humanoid-robotics",
+  "title": "Chapter 12 - Ethics and Social Implications of Humanoid Robots",
+  "description": "Learning Objectives",
+  "source": "@site/docs/module-3-advanced-control/chap-12-ethics-humanoid-robotics.md",
+  "sourceDirName": "module-3-advanced-control",
+  "slug": "/module-3-advanced-control/chap-12-ethics-humanoid-robotics",
+  "permalink": "/docs/module-3-advanced-control/chap-12-ethics-humanoid-robotics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/physical-ai-book/edit/main/docs/module-3-advanced-control/chap-12-ethics-humanoid-robotics.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "chap-12-ethics-humanoid-robotics",
+    "title": "Chapter 12 - Ethics and Social Implications of Humanoid Robots",
+    "sidebar_label": "12. Ethics and Social Implications of Humanoid Robots"
+  },
+  "sidebar": "bookSidebar",
+  "previous": {
+    "title": "11. Safety in Humanoid Robotics",
+    "permalink": "/docs/module-3-advanced-control/chap-11-safety-in-robotics"
+  },
+  "next": {
+    "title": "13. Advanced HRI in Applications",
+    "permalink": "/docs/module-4-applications/chap-13-human-robot-interaction-principles"
+  }
+}

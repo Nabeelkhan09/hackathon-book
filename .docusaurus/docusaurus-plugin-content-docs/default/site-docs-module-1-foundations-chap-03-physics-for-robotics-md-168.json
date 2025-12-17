@@ -1,0 +1,28 @@
+{
+  "id": "module-1-foundations/chap-03-physics-for-robotics",
+  "title": "Chapter 3 - Physics of Physical AI Systems",
+  "description": "Learning Objectives",
+  "source": "@site/docs/module-1-foundations/chap-03-physics-for-robotics.md",
+  "sourceDirName": "module-1-foundations",
+  "slug": "/module-1-foundations/chap-03-physics-for-robotics",
+  "permalink": "/docs/module-1-foundations/chap-03-physics-for-robotics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/physical-ai-book/edit/main/docs/module-1-foundations/chap-03-physics-for-robotics.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "chap-03-physics-for-robotics",
+    "title": "Chapter 3 - Physics of Physical AI Systems",
+    "sidebar_label": "03. Physics of Physical AI Systems"
+  },
+  "sidebar": "bookSidebar",
+  "previous": {
+    "title": "02. Foundations of Humanoid Robotics",
+    "permalink": "/docs/module-1-foundations/chap-02-history-evolution-humanoid-robotics"
+  },
+  "next": {
+    "title": "04. Mathematics for Physical AI",
+    "permalink": "/docs/module-1-foundations/chap-04-mathematics-robot-control"
+  }
+}

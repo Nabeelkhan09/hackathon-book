@@ -1,0 +1,28 @@
+{
+  "id": "module-1-foundations/chap-04-mathematics-robot-control",
+  "title": "Chapter 4 - Mathematics for Physical AI",
+  "description": "Learning Objectives",
+  "source": "@site/docs/module-1-foundations/chap-04-mathematics-robot-control.md",
+  "sourceDirName": "module-1-foundations",
+  "slug": "/module-1-foundations/chap-04-mathematics-robot-control",
+  "permalink": "/docs/module-1-foundations/chap-04-mathematics-robot-control",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/physical-ai-book/edit/main/docs/module-1-foundations/chap-04-mathematics-robot-control.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "chap-04-mathematics-robot-control",
+    "title": "Chapter 4 - Mathematics for Physical AI",
+    "sidebar_label": "04. Mathematics for Physical AI"
+  },
+  "sidebar": "bookSidebar",
+  "previous": {
+    "title": "03. Physics of Physical AI Systems",
+    "permalink": "/docs/module-1-foundations/chap-03-physics-for-robotics"
+  },
+  "next": {
+    "title": "05. Sensory Systems in Humanoid Robots",
+    "permalink": "/docs/module-2-humanoid-design/chap-05-sensory-systems-in-robots"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "module-3-advanced-control/chap-09-programming-for-robotics",
+  "title": "Chapter 9 - Programming Advanced Control Systems",
+  "description": "Learning Objectives",
+  "source": "@site/docs/module-3-advanced-control/chap-09-programming-for-robotics.md",
+  "sourceDirName": "module-3-advanced-control",
+  "slug": "/module-3-advanced-control/chap-09-programming-for-robotics",
+  "permalink": "/docs/module-3-advanced-control/chap-09-programming-for-robotics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/physical-ai-book/edit/main/docs/module-3-advanced-control/chap-09-programming-for-robotics.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "chap-09-programming-for-robotics",
+    "title": "Chapter 9 - Programming Advanced Control Systems",
+    "sidebar_label": "09. Programming Advanced Control Systems"
+  },
+  "sidebar": "bookSidebar",
+  "previous": {
+    "title": "08. Software Architecture for Humanoid Robots",
+    "permalink": "/docs/module-2-humanoid-design/chap-08-robot-operating-systems"
+  },
+  "next": {
+    "title": "10. Humanoid Robot Simulation",
+    "permalink": "/docs/module-3-advanced-control/chap-10-simulation-environments"
+  }
+}

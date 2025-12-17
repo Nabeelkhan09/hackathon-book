@@ -1,0 +1,326 @@
+/**
+ * Custom CSS for Physical AI & Humanoid Robotics Book
+ */
+
+/* Brand colors for Physical AI & Humanoid Robotics theme */
+:root {
+  --ifm-color-primary: #4c78a8;
+  --ifm-color-primary-dark: #3d6ca3;
+  --ifm-color-primary-darker: #396599;
+  --ifm-color-primary-darkest: #2f537d;
+  --ifm-color-primary-light: #5a84b3;
+  --ifm-color-primary-lighter: #6990bd;
+  --ifm-color-primary-lightest: #7aa0c9;
+  --ifm-color-secondary: #555;
+  --ifm-color-secondary-dark: #444;
+  --ifm-color-secondary-darker: #3a3a3a;
+  --ifm-color-secondary-darkest: #292929;
+  --ifm-color-secondary-light: #7a7a7a;
+  --ifm-color-secondary-lighter: #949494;
+  --ifm-color-secondary-lightest: #bebebe;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(76, 120, 168, 0.2);
+  --ifm-navbar-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  --ifm-footer-background-color: #1a1a1a;
+  --ifm-hero-background-color: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+
+  /* Additional custom variables for the book */
+  --book-module-intro-bg: #f0f4f8;
+  --book-module-intro-border: #4c78a8;
+  --book-module-intro-text: #212529;
+}
+
+/* Dark mode adjustments */
+[data-theme='dark'] {
+  --ifm-color-primary: #7aa0c9;
+  --ifm-color-primary-dark: #6990bd;
+  --ifm-color-primary-darker: #5a84b3;
+  --ifm-color-primary-darkest: #4c78a8;
+  --ifm-color-primary-light: #8cb5d2;
+  --ifm-color-primary-lighter: #9dcadd;
+  --ifm-color-primary-lightest: #afdbec;
+  --docusaurus-highlighted-code-line-bg: rgba(76, 120, 168, 0.3);
+  --ifm-hero-background-color: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
+
+  /* Dark mode variables for the book */
+  --book-module-intro-bg: #2d2d2d;
+  --book-module-intro-border: #7aa0c9;
+  --book-module-intro-text: #f8f9fa;
+}
+
+/* Navbar customization */
+.navbar {
+  background-color: var(--ifm-color-emphasis-100);
+  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+  box-shadow: var(--ifm-navbar-shadow);
+}
+
+/* Hero banner styling */
+.hero--primary {
+  background: var(--ifm-hero-background-color);
+  color: white;
+}
+
+.hero__title {
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  color: white;
+}
+
+.hero__subtitle {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1.2rem;
+}
+
+/* Button styling */
+.button--secondary {
+  background-color: white;
+  color: var(--ifm-color-primary);
+  border-color: white;
+}
+
+.button--secondary:hover {
+  background-color: rgba(255, 255, 255, 0.9);
+  border-color: var(--ifm-color-primary);
+  color: var(--ifm-color-primary);
+}
+
+/* Footer styling */
+.footer {
+  background-color: var(--ifm-footer-background-color);
+  color: white;
+}
+
+.footer h4 {
+  color: white;
+}
+
+.footer a {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.footer a:hover {
+  color: white;
+}
+
+/* Homepage features */
+.module-intro {
+  padding: 2rem 0;
+  background-color: var(--book-module-intro-bg);
+  border-left: 4px solid var(--book-module-intro-border);
+  color: var(--book-module-intro-text);
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+  border-radius: 0 4px 4px 0;
+}
+
+.module-intro h2 {
+  margin-top: 0;
+  color: var(--book-module-intro-border);
+}
+
+.module-intro ul li strong {
+  color: var(--ifm-color-primary);
+}
+
+/* Docs styling */
+.markdown h1 {
+  color: var(--ifm-color-primary);
+}
+
+.markdown h2 {
+  color: var(--ifm-color-primary);
+  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+  padding-bottom: 0.5rem;
+}
+
+/* Announcement bar */
+.announcementBar {
+  background-color: var(--ifm-color-primary);
+  color: white;
+}
+
+.announcementBar-content {
+  font-size: 0.9rem;
+}
+
+/* Card-like elements */
+.card {
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Code blocks */
+.docusaurus-highlight-code-line {
+  background-color: var(--docusaurus-highlighted-code-line-bg);
+  display: block;
+  margin: 0 calc(-1 * var(--ifm-pre-padding));
+  padding: 0 var(--ifm-pre-padding);
+}
+
+/* Custom styles for chapter objectives */
+.chapter-objectives {
+  background-color: #e7f3ff;
+  border-left: 4px solid #007cba;
+  padding: 1rem;
+  margin: 1.5rem 0;
+}
+
+.chapter-objectives h3 {
+  margin-top: 0;
+  color: #005a8e;
+}
+
+.chapter-objectives ul {
+  margin-bottom: 0;
+}
+
+/* Custom styles for chapter summaries */
+.chapter-summary {
+  background-color: #f0f8f0;
+  border-left: 4px solid #54a24b;
+  padding: 1rem;
+  margin: 1.5rem 0;
+}
+
+.chapter-summary h3 {
+  margin-top: 0;
+  color: #3b7833;
+}
+
+/* Progress bar styles for progress page */
+.progressBar {
+  width: 100%;
+  height: 20px;
+  background-color: #e0e0e0;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 1rem 0;
+}
+
+.progressFill {
+  height: 100%;
+  background-color: var(--ifm-color-primary);
+  transition: width 0.3s ease;
+}
+
+/* Navigation sidebar customization */
+.menu__list-item-collapsible .menu__link--sublist {
+  background: transparent;
+  color: var(--ifm-color-primary);
+}
+
+.menu__link--active:not(.menu__link--sublist) {
+  border-left: 3px solid var(--ifm-color-primary);
+  padding-left: 12px;
+}
+
+/* Improved accessibility */
+img[alt="docusaurus"] {
+  border-radius: 8px;
+}
+
+/* Custom styling for interactive demos */
+.interactive-demo {
+  background: var(--ifm-color-emphasis-100);
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+  border-left: 4px solid var(--ifm-color-primary);
+}
+
+/* Table styling */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+}
+
+table th, table td {
+  padding: 0.75rem;
+  text-align: left;
+  border: 1px solid var(--ifm-color-emphasis-200);
+}
+
+table th {
+  background-color: var(--ifm-color-emphasis-100);
+  font-weight: 600;
+}
+
+/* Blockquotes styling */
+blockquote {
+  border-left: 4px solid var(--ifm-color-primary);
+  background-color: var(--ifm-color-emphasis-100);
+  padding: 1rem 1.5rem;
+  margin: 1.5rem 0;
+  font-style: italic;
+}
+
+/* Callout boxes */
+.alert--info {
+  background-color: #e3f2fd;
+  border-color: #2196f3;
+}
+
+.alert--warning {
+  background-color: #fff8e1;
+  border-color: #ffc107;
+}
+
+.alert--success {
+  background-color: #e8f5e9;
+  border-color: #4caf50;
+}
+
+[data-theme='dark'] .alert--info {
+  background-color: #1a237e20;
+  border-color: #64b5f6;
+}
+
+[data-theme='dark'] .alert--warning {
+  background-color: #ff8f0020;
+  border-color: #ffb300;
+}
+
+[data-theme='dark'] .alert--success {
+  background-color: #2e7d3220;
+  border-color: #81c784;
+}
+
+/* Breadcrumb navigation */
+.breadcrumbs__item {
+  font-size: 0.9rem;
+}
+
+/* Code block enhancements */
+.prism-code {
+  border-radius: 6px;
+  font-size: 0.85rem;
+}
+
+/* Sidebar styling */
+.sidebar {
+  border-right: 1px solid var(--ifm-color-emphasis-200);
+}
+
+/* Search bar customization */
+.navbar__search-input {
+  border-radius: 4px;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  padding: 6px 12px;
+}
+
+/* Footer customization */
+.footer--dark {
+  background-color: var(--ifm-footer-background-color);
+}

@@ -1,0 +1,37 @@
+<?xml version="1.0" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a1a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4c78a8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bgGradient)" />
+
+  <!-- Center icon -->
+  <g transform="translate(600, 315)">
+    <circle cx="0" cy="-30" r="80" fill="#ffffff" opacity="0.9" />
+    <rect x="-50" y="0" width="100" height="80" rx="10" fill="#ffffff" opacity="0.9"/>
+    <circle cx="-25" cy="25" r="10" fill="#4c78a8" />
+    <circle cx="25" cy="25" r="10" fill="#4c78a8" />
+    <line x1="0" y1="-100" x2="0" y2="-120" stroke="#ffffff" stroke-width="4"/>
+    <circle cx="0" cy="-125" r="6" fill="#ffffff" />
+    
+    <!-- Chip graphic -->
+    <rect x="-40" y="100" width="80" height="25" rx="5" fill="#ffffff" opacity="0.9"/>
+    <rect x="-30" y="110" width="15" height="15" fill="#4c78a8" />
+    <rect x="-5" y="110" width="15" height="15" fill="#4c78a8" />
+    <rect x="20" y="110" width="15" height="15" fill="#4c78a8" />
+  </g>
+
+  <!-- Title -->
+  <text x="600" y="500" font-family="Arial, sans-serif" font-size="48" fill="white" text-anchor="middle" font-weight="bold">
+    Physical AI &amp; Humanoid Robotics
+  </text>
+  
+  <!-- Tagline -->
+  <text x="600" y="560" font-family="Arial, sans-serif" font-size="24" fill="#cccccc" text-anchor="middle">
+    A comprehensive guide for beginners to intermediate learners
+  </text>
+</svg>

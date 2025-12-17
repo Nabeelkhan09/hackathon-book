@@ -1,0 +1,28 @@
+{
+  "id": "module-1-foundations/chap-02-history-evolution-humanoid-robotics",
+  "title": "Chapter 2 - Foundations of Humanoid Robotics",
+  "description": "Learning Objectives",
+  "source": "@site/docs/module-1-foundations/chap-02-history-evolution-humanoid-robotics.md",
+  "sourceDirName": "module-1-foundations",
+  "slug": "/module-1-foundations/chap-02-history-evolution-humanoid-robotics",
+  "permalink": "/docs/module-1-foundations/chap-02-history-evolution-humanoid-robotics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/physical-ai-book/edit/main/docs/module-1-foundations/chap-02-history-evolution-humanoid-robotics.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "chap-02-history-evolution-humanoid-robotics",
+    "title": "Chapter 2 - Foundations of Humanoid Robotics",
+    "sidebar_label": "02. Foundations of Humanoid Robotics"
+  },
+  "sidebar": "bookSidebar",
+  "previous": {
+    "title": "01. Introduction to Physical AI",
+    "permalink": "/docs/module-1-foundations/chap-01-introduction-to-physical-ai"
+  },
+  "next": {
+    "title": "03. Physics of Physical AI Systems",
+    "permalink": "/docs/module-1-foundations/chap-03-physics-for-robotics"
+  }
+}

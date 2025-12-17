@@ -1,0 +1,28 @@
+{
+  "id": "module-4-applications/chap-15-introduction-learning-physical-systems",
+  "title": "Chapter 15 - Learning and Adaptation in Humanoid Applications",
+  "description": "Learning Objectives",
+  "source": "@site/docs/module-4-applications/chap-15-introduction-learning-physical-systems.md",
+  "sourceDirName": "module-4-applications",
+  "slug": "/module-4-applications/chap-15-introduction-learning-physical-systems",
+  "permalink": "/docs/module-4-applications/chap-15-introduction-learning-physical-systems",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/physical-ai-book/edit/main/docs/module-4-applications/chap-15-introduction-learning-physical-systems.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "chap-15-introduction-learning-physical-systems",
+    "title": "Chapter 15 - Learning and Adaptation in Humanoid Applications",
+    "sidebar_label": "15. Learning and Adaptation in Applications"
+  },
+  "sidebar": "bookSidebar",
+  "previous": {
+    "title": "14. Perception and Cognition for Applications",
+    "permalink": "/docs/module-4-applications/chap-14-data-processing-in-robotics"
+  },
+  "next": {
+    "title": "16. Capstone Project and Future Directions",
+    "permalink": "/docs/module-4-applications/chap-16-module-project-and-conclusion"
+  }
+}

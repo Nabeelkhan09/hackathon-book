@@ -1,0 +1,28 @@
+{
+  "id": "module-2-humanoid-design/chap-06-actuators-and-movement",
+  "title": "Chapter 6 - Humanoid Actuators and Natural Movement",
+  "description": "Learning Objectives",
+  "source": "@site/docs/module-2-humanoid-design/chap-06-actuators-and-movement.md",
+  "sourceDirName": "module-2-humanoid-design",
+  "slug": "/module-2-humanoid-design/chap-06-actuators-and-movement",
+  "permalink": "/docs/module-2-humanoid-design/chap-06-actuators-and-movement",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/physical-ai-book/edit/main/docs/module-2-humanoid-design/chap-06-actuators-and-movement.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "chap-06-actuators-and-movement",
+    "title": "Chapter 6 - Humanoid Actuators and Natural Movement",
+    "sidebar_label": "06. Humanoid Actuators and Natural Movement"
+  },
+  "sidebar": "bookSidebar",
+  "previous": {
+    "title": "05. Sensory Systems in Humanoid Robots",
+    "permalink": "/docs/module-2-humanoid-design/chap-05-sensory-systems-in-robots"
+  },
+  "next": {
+    "title": "07. Control Systems for Humanoid Robots",
+    "permalink": "/docs/module-2-humanoid-design/chap-07-control-theory-basics"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "module-2-humanoid-design/chap-07-control-theory-basics",
+  "title": "Chapter 7 - Control Systems for Humanoid Robots",
+  "description": "Learning Objectives",
+  "source": "@site/docs/module-2-humanoid-design/chap-07-control-theory-basics.md",
+  "sourceDirName": "module-2-humanoid-design",
+  "slug": "/module-2-humanoid-design/chap-07-control-theory-basics",
+  "permalink": "/docs/module-2-humanoid-design/chap-07-control-theory-basics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/physical-ai-book/edit/main/docs/module-2-humanoid-design/chap-07-control-theory-basics.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "chap-07-control-theory-basics",
+    "title": "Chapter 7 - Control Systems for Humanoid Robots",
+    "sidebar_label": "07. Control Systems for Humanoid Robots"
+  },
+  "sidebar": "bookSidebar",
+  "previous": {
+    "title": "06. Humanoid Actuators and Natural Movement",
+    "permalink": "/docs/module-2-humanoid-design/chap-06-actuators-and-movement"
+  },
+  "next": {
+    "title": "08. Software Architecture for Humanoid Robots",
+    "permalink": "/docs/module-2-humanoid-design/chap-08-robot-operating-systems"
+  }
+}

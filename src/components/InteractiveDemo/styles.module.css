@@ -1,0 +1,8 @@
+.interactiveDemo {
+  margin-bottom: 2rem;
+  border-left: 4px solid #54a24b;
+}
+
+.interactiveDemo .card__body {
+  background-color: #f0f7f0;
+}

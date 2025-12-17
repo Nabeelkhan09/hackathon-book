@@ -1,0 +1,28 @@
+{
+  "id": "module-3-advanced-control/chap-10-simulation-environments",
+  "title": "Chapter 10 - Humanoid Robot Simulation",
+  "description": "Learning Objectives",
+  "source": "@site/docs/module-3-advanced-control/chap-10-simulation-environments.md",
+  "sourceDirName": "module-3-advanced-control",
+  "slug": "/module-3-advanced-control/chap-10-simulation-environments",
+  "permalink": "/docs/module-3-advanced-control/chap-10-simulation-environments",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/physical-ai-book/edit/main/docs/module-3-advanced-control/chap-10-simulation-environments.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "chap-10-simulation-environments",
+    "title": "Chapter 10 - Humanoid Robot Simulation",
+    "sidebar_label": "10. Humanoid Robot Simulation"
+  },
+  "sidebar": "bookSidebar",
+  "previous": {
+    "title": "09. Programming Advanced Control Systems",
+    "permalink": "/docs/module-3-advanced-control/chap-09-programming-for-robotics"
+  },
+  "next": {
+    "title": "11. Safety in Humanoid Robotics",
+    "permalink": "/docs/module-3-advanced-control/chap-11-safety-in-robotics"
+  }
+}

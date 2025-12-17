@@ -1,0 +1,28 @@
+{
+  "id": "module-4-applications/chap-14-data-processing-in-robotics",
+  "title": "Chapter 14 - Perception and Cognition for Humanoid Applications",
+  "description": "Learning Objectives",
+  "source": "@site/docs/module-4-applications/chap-14-data-processing-in-robotics.md",
+  "sourceDirName": "module-4-applications",
+  "slug": "/module-4-applications/chap-14-data-processing-in-robotics",
+  "permalink": "/docs/module-4-applications/chap-14-data-processing-in-robotics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/physical-ai-book/edit/main/docs/module-4-applications/chap-14-data-processing-in-robotics.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "chap-14-data-processing-in-robotics",
+    "title": "Chapter 14 - Perception and Cognition for Humanoid Applications",
+    "sidebar_label": "14. Perception and Cognition for Applications"
+  },
+  "sidebar": "bookSidebar",
+  "previous": {
+    "title": "13. Advanced HRI in Applications",
+    "permalink": "/docs/module-4-applications/chap-13-human-robot-interaction-principles"
+  },
+  "next": {
+    "title": "15. Learning and Adaptation in Applications",
+    "permalink": "/docs/module-4-applications/chap-15-introduction-learning-physical-systems"
+  }
+}

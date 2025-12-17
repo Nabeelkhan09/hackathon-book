@@ -1,0 +1,28 @@
+{
+  "id": "module-2-humanoid-design/chap-08-robot-operating-systems",
+  "title": "Chapter 8 - Software Architecture for Humanoid Robots",
+  "description": "Learning Objectives",
+  "source": "@site/docs/module-2-humanoid-design/chap-08-robot-operating-systems.md",
+  "sourceDirName": "module-2-humanoid-design",
+  "slug": "/module-2-humanoid-design/chap-08-robot-operating-systems",
+  "permalink": "/docs/module-2-humanoid-design/chap-08-robot-operating-systems",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/physical-ai-book/edit/main/docs/module-2-humanoid-design/chap-08-robot-operating-systems.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "chap-08-robot-operating-systems",
+    "title": "Chapter 8 - Software Architecture for Humanoid Robots",
+    "sidebar_label": "08. Software Architecture for Humanoid Robots"
+  },
+  "sidebar": "bookSidebar",
+  "previous": {
+    "title": "07. Control Systems for Humanoid Robots",
+    "permalink": "/docs/module-2-humanoid-design/chap-07-control-theory-basics"
+  },
+  "next": {
+    "title": "09. Programming Advanced Control Systems",
+    "permalink": "/docs/module-3-advanced-control/chap-09-programming-for-robotics"
+  }
+}
